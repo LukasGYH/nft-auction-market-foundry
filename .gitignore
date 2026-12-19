@@ -1,0 +1,9 @@
+/out/
+/cache/
+/broadcast/
+/.env
+/.env.*
+!/.env.example
+
+/coverage-html/
+/lcov.info
